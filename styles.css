@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(238, 220, 60); /* Color Amarillo */
+    color: #333; /* Texto por defecto */
+    transition: background-color 0.5s, color 0.5s;
+}
+
+/* -------------------------------------- */
+/* MENÚ DE NAVEGACIÓN (Reparado) */
+/* -------------------------------------- */
+
+.menu {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    background-color: #333; /* Fondo negro/gris para la BARRA COMPLETA */
+    padding: 10px 20px; /* Relleno para separar del borde de la ventana */
+}
+
+/* Estilos para los ENLACES (<a>) */
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px; /* Menos padding en los enlaces */
+    margin: 0 5px;
+    font-weight: bold;
+    background-color: transparent; /* Quitamos el fondo rojo individual */
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #6A6A6A;
+}
+
+/* Estilos para el BOTÓN (NUEVO) */
+#toggle-mode {
+    background-color: #f60000; /* Fondo rojo para el botón */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin-left: 20px; /* Separación de los enlaces */
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#toggle-mode:hover {
+    background-color: #cc0000;
+}
+
+/* -------------------------------------- */
+/* ESTILOS DE MODO OSCURO */
+/* -------------------------------------- */
+
+body.dark-mode {
+    background-color: #111; /* Fondo muy oscuro */
+    color: #f0f0f0; /* Texto muy claro */
+}
+
+body.dark-mode .menu {
+    background-color: #000;
+}
+
+body.dark-mode .menu a {
+    color: #ccc;
+}
+
+body.dark-mode .principal h1 {
+    color: #fff;
+}
+
+/* -------------------------------------- */
+/* RESTO DEL CONTENIDO Y RESPONSIVE */
+/* -------------------------------------- */
+
+.portada-container {
+    text-align: center;
+    padding: 0;
+}
+
+.imagen-portada {
+    width: 100%;
+    min-height: 250px;
+    object-fit: cover;
+    height: auto;
+    display: block;
+    margin: 0;
+    border-radius: 0; /* Lo hacemos de borde a borde */
+}
+
+.principal {
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .menu {
+        flex-direction: column;
+    }
+
+    .menu a, #toggle-mode {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
